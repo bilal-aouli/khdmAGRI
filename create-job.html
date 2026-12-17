@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نشر عرض عمل – KHADMA AGRI</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">KHADMA AGRI <span>خدمة فلاحية</span></a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a href="jobs.html">فرص العمل</a>
+      <a href="index.html#how">كيف تعمل المنصة</a>
+      <a href="index.html#companies">للشركات</a>
+      <a href="worker-dashboard.html">لوحة العامل</a>
+      <a href="company-dashboard.html">لوحة الشركة</a>
+    </nav>
+    <a class="btn btn-outline-light btn-sm" href="worker-register.html">إنشاء حساب</a>
+  </div>
+</header>
+<main>
+  <section class="page-head"><div class="container"><h1>نشر عرض عمل جديد</h1><p>املأ المجموعات الست ثم راجع العرض قبل النشر.</p></div></section>
+  <section class="section">
+    <div class="container form-wrap">
+      <form class="form" action="create-job.html" method="get">
+        <p class="note note-box">واجهة شكلية: البيانات لا تُحفظ ولا تُنشر فعلياً في هذه المرحلة.</p>
+        <fieldset class="group">
+          <legend>1. معلومات العرض</legend>
+          <div class="grid-2">
+          <div class="field"><label for="title">عنوان الوظيفة</label><input id="title" name="title" type="text" placeholder="مثال: جني الطماطم"></div>
+          <div class="field"><label for="activity">نوع النشاط الفلاحي</label><select id="activity" name="activity"><option value="">اختر</option><option>الجني</option><option>التلفيف والتوضيب</option><option>الصيانة الفلاحية</option><option>أخرى</option></select></div>
+          <div class="field"><label for="crop">نوع المحصول</label><input id="crop" name="crop" type="text" placeholder="مثال: طماطم، فلفل"></div>
+          <div class="field"><label for="workers">عدد العمال المطلوبين</label><input id="workers" name="workers" type="number" placeholder=""></div>
+          <div class="field field-wide"><label for="tasks">وصف المهام</label><textarea id="tasks" name="tasks" rows="3"></textarea></div>
+          </div>
+        </fieldset>
+        <fieldset class="group">
+          <legend>2. مكان العمل</legend>
+          <div class="grid-2">
+          <div class="field"><label for="region">الجهة</label><select id="region" name="region"><option value="">اختر</option><option>سوس ماسة</option></select></div>
+          <div class="field"><label for="province">الإقليم</label><select id="province" name="province"><option value="">اختر</option><option>اشتوكة آيت باها</option></select></div>
+          <div class="field"><label for="commune">الجماعة</label><select id="commune" name="commune"><option value="">اختر</option><option>آيت عميرة</option><option>بلفاع</option><option>سيدي بيبي</option><option>بيوكرى</option></select></div>
+          <div class="field"><label for="farm">اسم الضيعة أو مكان العمل</label><input id="farm" name="farm" type="text" placeholder=""></div>
+          <div class="field"><label for="address">العنوان</label><input id="address" name="address" type="text" placeholder=""></div>
+          <div class="field"><label for="meet">نقطة التجمع</label><input id="meet" name="meet" type="text" placeholder=""></div>
+          </div>
+        </fieldset>
+        <fieldset class="group">
+          <legend>3. الأجر والتعويضات</legend>
+          <div class="grid-2">
+          <div class="field"><label for="paytype">نوع الأجر</label><select id="paytype" name="paytype"><option value="">اختر</option><option>يومي</option><option>شهري</option><option>حسب الإنتاج</option></select></div>
+          <div class="field"><label for="amount">المبلغ بالدرهم</label><input id="amount" name="amount" type="number" placeholder=""></div>
+          <div class="field"><label for="payway">طريقة الأداء</label><select id="payway" name="payway"><option value="">اختر</option><option>نقداً</option><option>تحويل بنكي</option><option>أسبوعياً</option><option>شهرياً</option></select></div>
+          <div class="field"><label for="meals">الوجبات</label><select id="meals" name="meals"><option value="">اختر</option><option>متوفرة</option><option>غير متوفرة</option></select></div>
+          <div class="field"><label for="lodging">الإقامة</label><select id="lodging" name="lodging"><option value="">اختر</option><option>متوفرة</option><option>غير متوفرة</option></select></div>
+          <div class="field"><label for="extra">تعويضات إضافية إن وجدت</label><input id="extra" name="extra" type="text" placeholder=""></div>
+          </div>
+        </fieldset>
+        <fieldset class="group">
+          <legend>4. مدة العمل والتوقيت</legend>
+          <div class="grid-2">
+          <div class="field"><label for="start">تاريخ البداية</label><input id="start" name="start" type="date" placeholder=""></div>
+          <div class="field"><label for="end">تاريخ النهاية</label><input id="end" name="end" type="date" placeholder=""></div>
+          <div class="field"><label for="hours">ساعات العمل اليومية</label><input id="hours" name="hours" type="number" placeholder=""></div>
+          <div class="field"><label for="shift">توقيت الوردية</label><input id="shift" name="shift" type="text" placeholder="مثال: 07:00 – 15:00"></div>
+          <div class="field"><label for="workdays">أيام العمل</label><input id="workdays" name="workdays" type="text" placeholder="مثال: الاثنين إلى السبت"></div>
+          <div class="field"><label for="rest">أيام الراحة</label><input id="rest" name="rest" type="text" placeholder="مثال: الأحد"></div>
+          </div>
+        </fieldset>
+        <fieldset class="group">
+          <legend>5. النقل</legend>
+          <div class="grid-2">
+          <fieldset class="field field-wide choices"><legend>النقل</legend><label class="choice"><input type="radio" name="transport"> متوفر</label><label class="choice"><input type="radio" name="transport"> غير متوفر</label></fieldset>
+          <div class="field"><label for="ttype">نوع النقل</label><select id="ttype" name="ttype"><option value="">اختر</option><option>حافلة</option><option>شاحنة مرخصة لنقل العمال</option><option>سيارة</option></select></div>
+          <div class="field"><label for="tpoints">نقاط التجمع</label><input id="tpoints" name="tpoints" type="text" placeholder=""></div>
+          <div class="field"><label for="ttime">وقت الانطلاق</label><input id="ttime" name="ttime" type="time" placeholder=""></div>
+          <fieldset class="field field-wide choices"><legend>كلفة النقل</legend><label class="choice"><input type="radio" name="tfree"> مجاني</label><label class="choice"><input type="radio" name="tfree"> بمقابل</label></fieldset>
+          </div>
+        </fieldset>
+        <fieldset class="group">
+          <legend>6. شروط الترشح</legend>
+          <div class="grid-2">
+          <div class="field"><label for="exp">الخبرة المطلوبة</label><input id="exp" name="exp" type="text" placeholder=""></div>
+          <div class="field"><label for="skills">المهارات</label><input id="skills" name="skills" type="text" placeholder=""></div>
+          <div class="field"><label for="age">السن (عند وجود شرط قانوني ومبرر)</label><input id="age" name="age" type="number" placeholder=""></div>
+          <div class="field"><label for="deadline">آخر أجل للترشح</label><input id="deadline" name="deadline" type="date" placeholder=""></div>
+          <div class="field"><label for="phone">رقم التواصل</label><input id="phone" name="phone" type="tel" placeholder=""></div>
+          </div>
+        </fieldset>
+        <div class="form-actions">
+          <button class="btn btn-ghost" type="button">حفظ كمسودة</button>
+          <button class="btn btn-ghost" type="button">معاينة العرض</button>
+          <button class="btn btn-primary" type="button">نشر العرض</button>
+        </div>
+        <p class="note">للاطلاع على شكل العرض عند نشره: <a href="job-details.html">صفحة تفاصيل العرض</a> · <a href="company-dashboard.html">العودة إلى لوحة الشركة</a></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div><strong>KHADMA AGRI</strong><p>خدمة فلاحية – نموذج واجهة أولي، البيانات والصور المعروضة توضيحية.</p></div>
+    <nav aria-label="روابط التذييل">
+      <a href="jobs.html">فرص العمل</a>
+      <a href="worker-register.html">تسجيل العامل</a>
+      <a href="company-register.html">تسجيل الشركة</a>
+      <a href="create-job.html">نشر عرض</a>
+    </nav>
+  </div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

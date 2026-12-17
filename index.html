@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KHADMA AGRI – خدمة فلاحية</title>
+  <meta name="description" content="منصة لتنظيم العمل الفلاحي الموسمي: عروض العمل، الترشح، الورديات والنقل.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">KHADMA AGRI <span>خدمة فلاحية</span></a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a href="jobs.html">فرص العمل</a>
+      <a href="#how">كيف تعمل المنصة</a>
+      <a href="#companies">للشركات</a>
+      <a href="worker-dashboard.html">لوحة العامل</a>
+      <a href="company-dashboard.html">لوحة الشركة</a>
+    </nav>
+    <a class="btn btn-outline-light btn-sm" href="worker-register.html">إنشاء حساب</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">اشتوكة آيت باها</span>
+        <h1 class="hero-title" data-blur-text>لقّي خدمتك الفلاحية بسهولة</h1>
+        <p class="hero-lead">منصة تنظم العمل الفلاحي الموسمي من نشر العرض إلى اختيار العمال وتنظيم الحضور والنقل.</p>
+        <div class="hero-actions">
+          <a class="star-border" href="jobs.html"><span class="star-border__inner">البحث عن عمل</span></a>
+          <a class="btn btn-outline-light" href="company-register.html">تسجيل شركة أو ضيعة</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/images/field.jpg" width="1200" height="675" fetchpriority="high" alt="عمال يجنون الخضر في ضيعة فلاحية قرب بيوت مغطاة">
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section-alt" id="how" data-reveal>
+    <div class="container">
+      <h2 class="section-title">كيف تعمل المنصة</h2>
+      <ol class="steps">
+        <li><h3>الشركة تنشر العرض</h3><p>تحدد النشاط والأجر والمدة والنقل وعدد العمال المطلوبين.</p></li>
+        <li><h3>العامل يترشح</h3><p>يتصفح العروض حسب المنطقة والنشاط ويرسل ترشحه.</p></li>
+        <li><h3>الشركة تنتقي العمال</h3><p>تراجع الطلبات وتقبل العدد المطلوب.</p></li>
+        <li><h3>تنظيم الوردية والنقل</h3><p>تحديد التوقيت ونقطة التجمع وتسجيل الحضور.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FEATURED JOBS -->
+  <section class="section" id="jobs" data-reveal>
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">فرص عمل مختارة</h2>
+        <span class="badge badge-demo">بيانات توضيحية</span>
+      </div>
+      <div class="cards">
+        <article class="offer-card">
+          <img src="assets/images/tomato.jpg" width="1200" height="800" loading="lazy" alt="عمال يجنون الطماطم داخل بيت مغطى">
+          <div class="body">
+            <h3><a href="job-details.html">جني الطماطم</a></h3>
+            <p class="job-meta">ضيعة توضيحية – آيت عميرة</p>
+            <p class="row-facts"><span>90 درهم / اليوم</span><span>شهران</span><span>النقل متوفر</span></p>
+            <span class="badge badge-ok">مفتوح</span>
+          </div>
+        </article>
+        <article class="offer-card">
+          <img src="assets/images/packing.jpg" width="1200" height="800" loading="lazy" alt="عاملات يفرزن ويوضبن الطماطم في وحدة تلفيف">
+          <div class="body">
+            <h3><a href="job-details.html">التلفيف والتوضيب</a></h3>
+            <p class="job-meta">وحدة توضيحية – بيوكرى</p>
+            <p class="row-facts"><span>85 درهم / اليوم</span><span>3 أشهر</span><span>النقل غير متوفر</span></p>
+            <span class="badge badge-ok">مفتوح</span>
+          </div>
+        </article>
+        <article class="offer-card">
+          <img src="assets/images/pepper.jpg" width="1200" height="800" loading="lazy" alt="عمال يجنون الفلفل داخل بيت مغطى">
+          <div class="body">
+            <h3><a href="job-details.html">جني الفلفل</a></h3>
+            <p class="job-meta">ضيعة توضيحية – بلفاع</p>
+            <p class="row-facts"><span>95 درهم / اليوم</span><span>6 أسابيع</span><span>النقل متوفر</span></p>
+            <span class="badge badge-warn">أماكن قليلة</span>
+          </div>
+        </article>
+      </div>
+      <a class="link-more" href="jobs.html">عرض كل الفرص</a>
+    </div>
+  </section>
+
+  <!-- COMPANIES -->
+  <section class="section section-alt" id="companies" data-reveal>
+    <div class="container split">
+      <div>
+        <h2 class="section-title">للشركات والضيعات الفلاحية</h2>
+        <p class="text">انشروا عروضكم، راجعوا الترشحات، نظموا الورديات ونقاط التجمع، وتابعوا حضور العمال من لوحة واحدة.</p>
+        <a class="btn btn-primary" href="company-register.html">تسجيل شركة أو ضيعة</a>
+      </div>
+      <div class="panel panel-art">
+        <img src="assets/images/maintenance.jpg" width="1200" height="800" loading="lazy" alt="عاملان يصلحان شبكة السقي في ضيعة">
+        <span class="badge badge-demo">مؤشرات توضيحية من لوحة الشركة</span>
+        <ul class="kpis">
+          <li><strong data-count="3">3</strong><span>عروض نشطة</span></li>
+          <li><strong data-count="80">80</strong><span>عاملاً مطلوباً</span></li>
+          <li><strong data-count="126">126</strong><span>طلب ترشح</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features" data-reveal>
+    <div class="container">
+      <h2 class="section-title">مميزات المنصة</h2>
+      <ul class="features">
+        <li><h3>عروض واضحة</h3><p>الأجر والمدة والنقل ظاهرة قبل فتح العرض.</p></li>
+        <li><h3>ترشح مباشر</h3><p>ملف واحد للعامل يُستعمل في كل الترشحات.</p></li>
+        <li><h3>تنظيم الورديات</h3><p>توقيت وعدد العمال ونقطة تجمع لكل وردية.</p></li>
+        <li><h3>النقل والحضور</h3><p>مقاعد النقل وقائمة الحضور في مكان واحد.</p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div><strong>KHADMA AGRI</strong><p>خدمة فلاحية – نموذج واجهة أولي، البيانات والصور المعروضة توضيحية.</p></div>
+    <nav aria-label="روابط التذييل">
+      <a href="jobs.html">فرص العمل</a>
+      <a href="worker-register.html">تسجيل العامل</a>
+      <a href="company-register.html">تسجيل الشركة</a>
+      <a href="create-job.html">نشر عرض</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

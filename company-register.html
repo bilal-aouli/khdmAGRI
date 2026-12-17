@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تسجيل الشركة – KHADMA AGRI</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">KHADMA AGRI <span>خدمة فلاحية</span></a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a href="jobs.html">فرص العمل</a>
+      <a href="index.html#how">كيف تعمل المنصة</a>
+      <a href="index.html#companies">للشركات</a>
+      <a href="worker-dashboard.html">لوحة العامل</a>
+      <a href="company-dashboard.html">لوحة الشركة</a>
+    </nav>
+    <a class="btn btn-outline-light btn-sm" href="worker-register.html">إنشاء حساب</a>
+  </div>
+</header>
+<main>
+  <section class="page-head"><div class="container"><h1>تسجيل شركة أو ضيعة</h1><p>عرّف بنشاطك لتبدأ بنشر العروض وتنظيم العمال.</p></div></section>
+  <section class="section">
+    <div class="container form-wrap">
+      <form class="form" action="company-register.html" method="get">
+        <p class="note note-box">واجهة شكلية: البيانات لا تُحفظ في هذه المرحلة.</p>
+        <fieldset class="group">
+          <legend>معلومات الشركة</legend>
+          <div class="grid-2">
+          <div class="field"><label for="cname">اسم الشركة أو الضيعة</label><input id="cname" name="cname" type="text" placeholder=""></div>
+          <div class="field"><label for="owner">اسم المسؤول</label><input id="owner" name="owner" type="text" placeholder=""></div>
+          <div class="field"><label for="activity">نوع النشاط الفلاحي</label><select id="activity" name="activity"><option value="">اختر</option><option>زراعة الخضر</option><option>الفواكه</option><option>التلفيف والتوضيب</option><option>أخرى</option></select></div>
+          <div class="field"><label for="city">المدينة</label><select id="city" name="city"><option value="">اختر</option><option>بيوكرى</option><option>آيت عميرة</option><option>بلفاع</option><option>سيدي بيبي</option></select></div>
+          <div class="field"><label for="province">الإقليم</label><select id="province" name="province"><option value="">اختر</option><option>اشتوكة آيت باها</option></select></div>
+          <div class="field"><label for="commune">الجماعة</label><input id="commune" name="commune" type="text" placeholder=""></div>
+          <div class="field field-wide"><label for="address">العنوان</label><textarea id="address" name="address" rows="3"></textarea></div>
+          <div class="field field-wide"><label for="about">معلومات تعريفية عن الشركة</label><textarea id="about" name="about" rows="3"></textarea></div>
+          </div>
+        </fieldset>
+        <fieldset class="group">
+          <legend>معلومات الاتصال</legend>
+          <div class="grid-2">
+          <div class="field"><label for="phone">رقم الهاتف</label><input id="phone" name="phone" type="tel" placeholder=""></div>
+          <div class="field"><label for="email">البريد الإلكتروني</label><input id="email" name="email" type="email" placeholder=""></div>
+          </div>
+        </fieldset>
+        <fieldset class="group">
+          <legend>شعار الشركة</legend>
+          <div class="logo-slot" role="img" aria-label="مكان الشعار">مكان الشعار</div>
+          <p class="note">مكان مخصص للشعار، دون رفع فعلي للملفات في هذه المرحلة.</p>
+        </fieldset>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="button">تسجيل الشركة</button>
+        </div>
+        <p class="note">بعد التسجيل: <a href="create-job.html">انشر أول عرض</a> · <a href="company-dashboard.html">لوحة الشركة</a></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div><strong>KHADMA AGRI</strong><p>خدمة فلاحية – نموذج واجهة أولي، البيانات والصور المعروضة توضيحية.</p></div>
+    <nav aria-label="روابط التذييل">
+      <a href="jobs.html">فرص العمل</a>
+      <a href="worker-register.html">تسجيل العامل</a>
+      <a href="company-register.html">تسجيل الشركة</a>
+      <a href="create-job.html">نشر عرض</a>
+    </nav>
+  </div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لوحة العامل – KHADMA AGRI</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dash-body">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">KHADMA AGRI <span>لوحة العامل</span></a>
+    <span class="badge badge-demo dash-demo">بيانات توضيحية</span>
+    <a class="btn btn-outline-light btn-sm" href="index.html">الموقع</a>
+  </div>
+</header>
+<div class="dash">
+  <aside class="sidebar">
+    <nav aria-label="قائمة لوحة العامل">
+      <a href="#home" aria-current="page">الرئيسية</a>
+      <a href="jobs.html">فرص العمل</a>
+      <a href="#applications">طلباتي</a>
+      <a href="worker-register.html">ملفي الشخصي</a>
+      <a href="#work">النقل والورديات</a>
+      <a href="#settings">الإعدادات</a>
+    </nav>
+  </aside>
+
+  <main class="dash-main">
+    <section id="home" class="dash-section" data-reveal>
+      <h1>مرحباً، عامل توضيحي</h1>
+      <div class="card profile">
+        <div class="profile-row"><strong>حالة الملف الشخصي</strong><span>80%</span></div>
+        <div class="progress" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="اكتمال الملف"><i style="width:80%"></i></div>
+        <p class="note">ينقصك: تاريخ بداية التوفر. <a href="worker-register.html">أكمل ملفك</a></p>
+      </div>
+    </section>
+
+    <section class="dash-section" data-reveal>
+      <h2>فرص مقترحة</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">العرض</th><th scope="col">المنطقة</th><th scope="col">الأجر</th><th scope="col">النقل</th><th scope="col">التفاصيل</th></tr></thead>
+        <tbody>
+          <tr><td>جني الطماطم</td><td>آيت عميرة</td><td>90 درهم / اليوم</td><td>متوفر</td><td><a href="job-details.html">عرض</a></td></tr>
+          <tr><td>جني الفلفل</td><td>بلفاع</td><td>95 درهم / اليوم</td><td>متوفر</td><td><a href="job-details.html">عرض</a></td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="applications" class="dash-section" data-reveal>
+      <h2>طلباتي</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">العرض</th><th scope="col">تاريخ الترشح</th><th scope="col">الحالة</th></tr></thead>
+        <tbody>
+          <tr><td>جني الطماطم – آيت عميرة</td><td>02/11/2026</td><td><span class="badge badge-ok">مقبول</span></td></tr>
+          <tr><td>التلفيف والتوضيب – بيوكرى</td><td>04/11/2026</td><td><span class="badge badge-warn">قيد المراجعة</span></td></tr>
+          <tr><td>جني الفواكه والخضر – سيدي بيبي</td><td>29/10/2026</td><td><span class="badge badge-bad">مرفوض</span></td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="work" class="dash-section" data-reveal>
+      <h2>النقل والورديات</h2>
+      <div class="card">
+        <p class="card-title">العرض المقبول: جني الطماطم</p>
+        <dl class="info">
+          <div><dt>تاريخ بداية العمل</dt><dd>01/12/2026</dd></div>
+          <div><dt>مكان العمل</dt><dd>ضيعة توضيحية، آيت عميرة</dd></div>
+          <div><dt>الوردية والتوقيت</dt><dd>صباحية، 07:00 – 15:00</dd></div>
+          <div><dt>معلومات النقل</dt><dd>مركز آيت عميرة، 05:45</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="settings" class="dash-section" data-reveal>
+      <h2>الإعدادات</h2>
+      <p class="note note-box">الإعدادات غير مفعلة في هذه المرحلة. لتعديل بياناتك افتح <a href="worker-register.html">ملفك الشخصي</a>.</p>
+    </section>
+  </main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

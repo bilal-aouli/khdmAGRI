@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لوحة الشركة – KHADMA AGRI</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dash-body">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">KHADMA AGRI <span>لوحة الشركة</span></a>
+    <span class="badge badge-demo dash-demo">بيانات توضيحية</span>
+    <a class="btn btn-outline-light btn-sm" href="index.html">الموقع</a>
+  </div>
+</header>
+<div class="dash">
+  <aside class="sidebar">
+    <nav aria-label="قائمة لوحة الشركة">
+      <a href="#overview" aria-current="page">نظرة عامة</a>
+      <a href="#offers">عروض العمل</a>
+      <a href="create-job.html">نشر عرض جديد</a>
+      <a href="#applications">طلبات العمال</a>
+      <a href="#workers">العمال</a>
+      <a href="#shifts">الورديات</a>
+      <a href="#transport">النقل</a>
+      <a href="#attendance">الحضور</a>
+      <a href="#settings">إعدادات الشركة</a>
+    </nav>
+  </aside>
+
+  <main class="dash-main">
+    <section id="overview" class="dash-section" data-reveal>
+      <h1>نظرة عامة</h1>
+      <p class="note">المؤشرات مأخوذة من بيانات العروض التوضيحية أدناه، وليست إحصائيات حقيقية.</p>
+      <ul class="stats">
+        <li><strong data-count="3">3</strong><span>عروض نشطة</span></li>
+        <li><strong data-count="80">80</strong><span>عاملاً مطلوباً</span></li>
+        <li><strong data-count="29">29</strong><span>طلبات جديدة</span></li>
+        <li><strong data-count="24">24</strong><span>عمال مقبولون</span></li>
+        <li><strong data-count="22">22</strong><span>عمال حاضرون</span></li>
+      </ul>
+    </section>
+
+    <section id="offers" class="dash-section" data-reveal>
+      <div class="section-head"><h2>العروض المنشورة</h2><a class="btn btn-primary btn-sm" href="create-job.html">نشر عرض جديد</a></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">اسم العرض</th><th scope="col">مكان العمل</th><th scope="col">المطلوب</th><th scope="col">الطلبات</th><th scope="col">البداية</th><th scope="col">الحالة</th><th scope="col">التفاصيل</th></tr></thead>
+        <tbody>
+          <tr><td>جني الطماطم</td><td>آيت عميرة</td><td>25</td><td>18</td><td>01/12/2026</td><td><span class="badge badge-ok">منشور</span></td><td><a href="job-details.html">عرض</a></td></tr>
+          <tr><td>جني الفلفل</td><td>بلفاع</td><td>15</td><td>9</td><td>28/11/2026</td><td><span class="badge badge-warn">أماكن قليلة</span></td><td><a href="job-details.html">عرض</a></td></tr>
+          <tr><td>التلفيف والتوضيب</td><td>بيوكرى</td><td>40</td><td>2</td><td>05/12/2026</td><td><span class="badge badge-demo">مسودة</span></td><td><a href="job-details.html">عرض</a></td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="applications" class="dash-section" data-reveal>
+      <h2>طلبات العمال</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">العامل</th><th scope="col">الهاتف (توضيحي)</th><th scope="col">الخبرة</th><th scope="col">العرض</th><th scope="col">تاريخ الترشح</th><th scope="col">الحالة</th></tr></thead>
+        <tbody>
+          <tr><td>عامل 1</td><td>06 •• •• 12 34</td><td>جني، سنتان</td><td>جني الطماطم</td><td>02/11/2026</td><td><span class="badge badge-ok">مقبول</span></td></tr>
+          <tr><td>عامل 2</td><td>06 •• •• 56 78</td><td>توضيب، 3 سنوات</td><td>التلفيف والتوضيب</td><td>04/11/2026</td><td><span class="badge badge-warn">قيد المراجعة</span></td></tr>
+          <tr><td>عامل 3</td><td>06 •• •• 90 12</td><td>بدون خبرة</td><td>جني الفلفل</td><td>05/11/2026</td><td><span class="badge badge-bad">مرفوض</span></td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="workers" class="dash-section" data-reveal>
+      <h2>العمال</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">العامل</th><th scope="col">العرض</th><th scope="col">الوردية</th><th scope="col">نقطة التجمع</th></tr></thead>
+        <tbody>
+          <tr><td>عامل 1</td><td>جني الطماطم</td><td>صباحية</td><td>مركز آيت عميرة</td></tr>
+          <tr><td>عامل 4</td><td>جني الفلفل</td><td>صباحية</td><td>مركز بلفاع</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="shifts" class="dash-section" data-reveal>
+      <h2>تنظيم العمل: الورديات</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">الوردية</th><th scope="col">البداية</th><th scope="col">النهاية</th><th scope="col">العمال</th><th scope="col">نقطة التجمع</th><th scope="col">الحالة</th></tr></thead>
+        <tbody>
+          <tr><td>صباحية</td><td>07:00</td><td>15:00</td><td>24</td><td>مركز آيت عميرة</td><td><span class="badge badge-ok">جارية</span></td></tr>
+          <tr><td>مسائية</td><td>14:00</td><td>20:00</td><td>12</td><td>مركز بلفاع</td><td><span class="badge badge-demo">مجدولة</span></td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="transport" class="dash-section" data-reveal>
+      <h2>النقل</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">وسيلة النقل</th><th scope="col">نقطة الانطلاق</th><th scope="col">الوجهة</th><th scope="col">المقاعد</th><th scope="col">المسجلون</th></tr></thead>
+        <tbody>
+          <tr><td>حافلة 1</td><td>مركز آيت عميرة</td><td>ضيعة آيت عميرة</td><td>30</td><td>24</td></tr>
+          <tr><td>حافلة 2</td><td>مركز بلفاع</td><td>ضيعة بلفاع</td><td>20</td><td>12</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="attendance" class="dash-section" data-reveal>
+      <h2>قائمة الحضور والغياب</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">العامل</th><th scope="col">الوردية</th><th scope="col">الحالة اليوم</th></tr></thead>
+        <tbody>
+          <tr><td>عامل 1</td><td>صباحية</td><td><span class="badge badge-ok">حاضر</span></td></tr>
+          <tr><td>عامل 4</td><td>صباحية</td><td><span class="badge badge-ok">حاضر</span></td></tr>
+          <tr><td>عامل 5</td><td>صباحية</td><td><span class="badge badge-bad">غائب</span></td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="settings" class="dash-section" data-reveal>
+      <h2>إعدادات الشركة</h2>
+      <p class="note note-box">الإعدادات غير مفعلة في هذه المرحلة. لتعديل بيانات الشركة افتح <a href="company-register.html">صفحة تسجيل الشركة</a>.</p>
+    </section>
+  </main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
